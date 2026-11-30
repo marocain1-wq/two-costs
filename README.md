@@ -21,6 +21,7 @@ Stories about living between Morocco and Australia.
 | Noch einmal bei null anfangen (Deutsch) | https://marocain1-wq.github.io/two-costs/australia/de/ |
 | Repartir de zéro, encore (Français) | https://marocain1-wq.github.io/two-costs/australia/fr/ |
 | البدء من الصفر، مرة أخرى (العربية) | https://marocain1-wq.github.io/two-costs/australia/ar/ |
+| Perdicaris & Cap Spartel (Tangier film; one page, English · Deutsch · Français · العربية buttons) | https://marocain1-wq.github.io/two-costs/tangier-afternoon/ |
 
 ## Drafts (not published yet)
 
