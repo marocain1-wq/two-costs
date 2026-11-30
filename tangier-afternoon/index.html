@@ -88,6 +88,9 @@ function firstLang() {
 }
 document.querySelectorAll('.langs button').forEach(b => b.addEventListener('click', () => { remember(b.dataset.lang); setLang(b.dataset.lang, true); }));
 window.addEventListener('hashchange', () => setLang(location.hash.slice(1)));
+v.addEventListener('error', () => {               // a stale page or file: reload the page once
+  try { if (!sessionStorage.getItem('ta-retry')) { sessionStorage.setItem('ta-retry', '1'); location.reload(); } } catch (e) {}
+});
 const first = firstLang();
 if (first !== 'en') setLang(first);
 })();
