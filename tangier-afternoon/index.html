@@ -47,7 +47,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:26px 0 34px;b
 <h1 id="h1">Perdicaris &amp; Cap Spartel</h1>
 <hr class="rule">
 <p class="sub" id="sub">Tangier · an afternoon to sunset · 28 November 2026</p>
-<video id="film" controls playsinline preload="metadata" poster="img/poster-en.jpg" src="video/perdicaris-cap-spartel-en.mp4"></video>
+<video id="film" controls playsinline preload="metadata" poster="img/poster-en.jpg" src="video/perdicaris-cap-spartel-en-v2.mp4"></video>
 <p class="intro" id="intro">An afternoon in Tangier: the drive through the villas, Perdicaris Park and its château, the story of Ion and Ellen Perdicaris and the kidnapping of 1904, then Cap Spartel at sunset, where the Atlantic meets the Mediterranean.</p>
 <p class="note" id="note">Video with English captions.</p>
 </main>
@@ -63,7 +63,7 @@ function setLang(l, fromButton) {
   $('h1').textContent = t.h1; $('sub').textContent = t.sub; $('intro').textContent = t.intro;
   $('note').textContent = t.note; $('sig').textContent = t.sig;
   document.querySelectorAll('.langs button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l));
-  const src = 'video/perdicaris-cap-spartel-' + l + '.mp4';
+  const src = 'video/perdicaris-cap-spartel-' + l + '-v2.mp4';
   if (v.getAttribute('src') !== src) {
     const at = v.currentTime || 0, playing = !v.paused && !v.ended;
     v.poster = 'img/poster-' + l + '.jpg';
