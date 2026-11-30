@@ -7,10 +7,11 @@
 <meta name="description" content="An afternoon in Tangier: the drive through the villas, Perdicaris Park and its château, the story of Ion and Ellen Perdicaris and the kidnapping of 1904, then Cap Spartel at sunset, where the Atlantic meets the Mediterranean.">
 <meta property="og:type" content="video.other">
 <meta property="og:title" content="Tangier · Perdicaris &amp; Cap Spartel">
-<meta property="og:description" content="An afternoon in Tangier: the drive through the villas, Perdicaris Park and its château, the story of Ion and Ellen Perdicaris and the kidnapping of 1904, then Cap Spartel at sunset, where the Atlantic meets the Mediterranean.">
+<meta property="og:description" content="English · Deutsch · Français · العربية. An afternoon in Tangier: Perdicaris Park and its château, the story of 1904, then the sunset at Cap Spartel, where the Atlantic meets the Mediterranean.">
 <meta property="og:url" content="https://marocain1-wq.github.io/two-costs/tangier-afternoon/">
-<meta property="og:image" content="https://marocain1-wq.github.io/two-costs/tangier-afternoon/img/poster-en.jpg">
-<meta property="og:image:width" content="1280"><meta property="og:image:height" content="720">
+<meta property="og:image" content="https://marocain1-wq.github.io/two-costs/tangier-afternoon/img/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sunset at Cap Spartel, Tangier. English, Deutsch, Français, العربية">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="en" href="https://marocain1-wq.github.io/two-costs/tangier-afternoon/"><link rel="alternate" hreflang="de" href="https://marocain1-wq.github.io/two-costs/tangier-afternoon/#de">
 <link rel="alternate" hreflang="fr" href="https://marocain1-wq.github.io/two-costs/tangier-afternoon/#fr"><link rel="alternate" hreflang="ar" href="https://marocain1-wq.github.io/two-costs/tangier-afternoon/#ar">
@@ -73,9 +74,19 @@ function setLang(l, fromButton) {
   }
   if (fromButton) history.replaceState(null, '', l === 'en' ? location.pathname + location.search : '#' + l);
 }
-document.querySelectorAll('.langs button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang, true)));
+function remember(l) { try { localStorage.setItem('ta-lang', l); } catch (e) {} }
+function firstLang() {
+  const h = location.hash.slice(1);
+  if (T[h]) return h;
+  try { const s = localStorage.getItem('ta-lang'); if (T[s]) return s; } catch (e) {}
+  const prefs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || 'en'];
+  for (const p of prefs) { const c = String(p).slice(0, 2).toLowerCase(); if (T[c]) return c; }
+  return 'en';
+}
+document.querySelectorAll('.langs button').forEach(b => b.addEventListener('click', () => { remember(b.dataset.lang); setLang(b.dataset.lang, true); }));
 window.addEventListener('hashchange', () => setLang(location.hash.slice(1)));
-if (location.hash.length > 1) setLang(location.hash.slice(1));
+const first = firstLang();
+if (first !== 'en') setLang(first);
 })();
 </script>
 </body>
