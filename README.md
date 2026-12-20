@@ -24,6 +24,7 @@ Stories about living between Morocco and Australia.
 | Perdicaris & Cap Spartel (Tangier film; one page, English · Deutsch · Français · العربية buttons) | https://marocain1-wq.github.io/two-costs/tangier-afternoon/ |
 | Australian Passport, Morocco Edition (Limited Series) (video; one page, English · Deutsch · Français · العربية buttons) | https://marocain1-wq.github.io/two-costs/passport-morocco-edition/ |
 | Peace Is Served (flight-menu video; one page, English · Deutsch · Français · الدارجة buttons) | https://marocain1-wq.github.io/two-costs/peace-is-served/ |
+| Mhère (8-part chapter series; one page, English · Deutsch · Français · العربية buttons) | https://marocain1-wq.github.io/two-costs/mhere/ |
 
 ## Drafts (not published yet)
 
